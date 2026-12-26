@@ -2,7 +2,7 @@ from functools import lru_cache
 from pathlib import Path
 from dotenv import load_dotenv
 import os
-from langchain_openai import ChatOpenAI, OpenAIEmbeddings
+from langchain_openai import ChatOpenAI
 ROOT = Path(__file__).resolve().parents[1]
 load_dotenv(ROOT / ".env")
 
